@@ -1,6 +1,29 @@
-# Stellar Classification (SDSS17): STAR, GALAXY, and QSO
+# Stellar Object Classification (SDSS17): STAR, GALAXY, and QSO
 
 A single, fully documented notebook (`main.ipynb`) that classifies astronomical objects from the Sloan Digital Sky Survey (SDSS DR17) into **STAR**, **GALAXY**, and **QSO** (quasar). It covers the whole workflow: data audit, cleaning, group-aware splitting, EDA, feature engineering, five candidate models (four classical machine learning models and one deep learning model), model selection, tuning, a one-time test evaluation, error analysis, and saved artifacts.
+
+
+## Project Metadata
+
+| Attribute | Details |
+|---|---|
+| **Project Title** | Stellar Classification |
+| **Dataset** | Sloan Digital Sky Survey – Data Release 17 (SDSS17) |
+| **Project Domain** | Astronomy, Astrophysics, and Artificial Intelligence |
+| **Project Type** | Supervised Classification |
+| **Learning Approach** | Machine Learning (ML) and Deep Learning (DL) |
+| **Problem Type** | Multi-Class Classification |
+| **Target Variable** | `class` (STAR, GALAXY, QSO) |
+| **Primary Objective** | Develop and evaluate ML and DL models to classify celestial objects based on their astronomical attributes. |
+| **Programming Language** | Python |
+| **Development Environment** | Jupyter Notebook |
+| **Core Libraries** | Pandas, NumPy, Plotly, SciPy, Statsmodels, Scikit-learn, XGBoost |
+| **Deep Learning Framework** | PyTorch |
+| **Evaluation Metrics** | Accuracy, Balanced Accuracy, Macro Precision, Macro Recall, Macro F1-Score, MCC, Log Loss, Confusion Matrix, ROC-AUC (OvR) |
+| **Project Category** | End-to-End Machine Learning and Deep Learning |
+
+---
+
 
 ## Results
 
