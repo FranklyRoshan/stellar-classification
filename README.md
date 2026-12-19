@@ -31,8 +31,8 @@ The test set is scored once, after every decision was made on the training data.
 
 | Model | Test macro-F1 | Test accuracy |
 |---|---:|---:|
-| Dummy classifier (majority class) | 0.2486 | |
-| Logistic Regression (default) | 0.9502 | |
+| Dummy classifier (majority class) | 0.2486 | 0.5945 |
+| Logistic Regression (default) | 0.9519 | 0.9573 |
 | **Random Forest (tuned, final)** | **0.9769** | **0.9801** |
 
 - Selected by grouped 5-fold cross-validation from five candidates and three feature sets: **Random Forest on feature set B** (five magnitudes, four color indices, and redshift), CV macro-F1 0.9754 before tuning.
